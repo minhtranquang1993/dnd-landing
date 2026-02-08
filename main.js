@@ -70,7 +70,7 @@ const observer = new IntersectionObserver(function(entries) {
 }, observerOptions);
 
 // Add fade-in class to all section children
-document.querySelectorAll('.pain-card, .method-card, .why-card, .testimonial-card').forEach(el => {
+document.querySelectorAll('.pain-card, .method-card, .why-card, .testimonial-card, .doctor-card, .press-item, .press-article').forEach(el => {
   el.classList.add('fade-in');
   observer.observe(el);
 });
