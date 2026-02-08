@@ -86,6 +86,15 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+// ===== DOCTOR CARDS ACTIVE STATE =====
+const doctorCards = document.querySelectorAll('.doctor-card');
+doctorCards.forEach(card => {
+  card.addEventListener('click', function() {
+    doctorCards.forEach(c => c.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+
 // ===== PHONE INPUT FORMATTING =====
 const phoneInput = document.getElementById('phone');
 phoneInput.addEventListener('input', function(e) {

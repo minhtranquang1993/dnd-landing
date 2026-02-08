@@ -414,12 +414,14 @@ ul {
 }
 
 .doctor-card:hover {
-  border-color: var(--primary);
+  border-color: var(--accent);
   box-shadow: var(--shadow-lg);
   transform: translateY(-4px);
+  background: linear-gradient(135deg, #FFF5F0, #FFFFFF);
 }
 
-.doctor-card.doctor-featured {
+.doctor-card.doctor-featured,
+.doctor-card.active {
   border-color: var(--accent);
   background: linear-gradient(135deg, #FFF5F0, #FFFFFF);
   box-shadow: var(--shadow-lg);
@@ -436,7 +438,9 @@ ul {
   box-shadow: 0 4px 15px rgba(0, 102, 204, 0.15);
 }
 
-.doctor-featured .doctor-photo {
+.doctor-featured .doctor-photo,
+.doctor-card.active .doctor-photo,
+.doctor-card:hover .doctor-photo {
   width: 160px;
   height: 160px;
   border-color: var(--accent);
